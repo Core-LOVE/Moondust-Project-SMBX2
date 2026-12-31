@@ -1,5 +1,7 @@
 Fork by Emral
 
+2nd Fork by KateBulka
+
 This fork requires Qt 5.15 minimum.
 
 -----------------
